@@ -1,6 +1,6 @@
 # mh3u-decomp
 
-[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/cnmgaar4v)
+[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/Qe9FjRCTgR)
 [![ByteMatch](https://img.shields.io/badge/ByteMatch-Progress-10b981)](https://bytematch.dev/LESISTIUS-MH/mh3u-decomp)
 
 An open-source, clean-room **matching C++ decompilation** project for **Monster Hunter 3 Ultimate** on Nintendo 3DS (`CTR-P-AMHP`, EU v1.0, ExHeader codename `MH3U`).
