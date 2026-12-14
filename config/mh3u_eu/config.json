@@ -1,0 +1,73 @@
+{
+  "version": "mh3u_eu",
+  "game": "Monster Hunter 3 Ultimate (3DS, EU v1.0)",
+  "title_id": "00040000000B1D00",
+  "product_code": "CTR-P-AMHP",
+  "exheader_codename": "MH3U",
+  "compiler": "ARMCC 4.1",
+  "arch": "arm",
+  "endian": "little",
+  "code_size": 12296192,
+  "code_sha256": "fb60817c7dbc0c246f14c4525bfc5ff7fc14698b99781e3d9f77fdeec0e83b6d",
+  "sections": {
+    ".text": {
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000000",
+      "size": "0x009FF5D0",
+      "pages": 2560
+    },
+    ".rodata": {
+      "vaddr": "0x00B00000",
+      "file_offset": "0x00A00000",
+      "size": "0x000834F0",
+      "pages": 132
+    },
+    ".data": {
+      "vaddr": "0x00B84000",
+      "file_offset": "0x00A84000",
+      "size": "0x001351A8",
+      "pages": 310
+    },
+    ".bss": {
+      "vaddr": "0x00CBA000",
+      "file_offset": null,
+      "size": "0x000E0A0C",
+      "pages": 0
+    }
+  },
+  "progress_categories": [
+    { "id": "game", "name": "Game (MH3U)" },
+    { "id": "mt", "name": "MT Framework" },
+    { "id": "sdk", "name": "Nintendo CTR SDK" }
+  ],
+  "units": [
+    {
+      "name": "init/fn_00100118",
+      "category": "sdk",
+      "src": "src/init/fn_00100118.cpp",
+      "text_start": "0x00100118",
+      "text_end": "0x00100160"
+    },
+    {
+      "name": "init/fn_00100160",
+      "category": "sdk",
+      "src": "src/init/fn_00100160.cpp",
+      "text_start": "0x00100160",
+      "text_end": "0x00100198"
+    },
+    {
+      "name": "init/fn_00100198",
+      "category": "sdk",
+      "src": "src/init/fn_00100198.cpp",
+      "text_start": "0x00100198",
+      "text_end": "0x001001E0"
+    },
+    {
+      "name": "init/fn_001001E0",
+      "category": "sdk",
+      "src": "src/init/fn_001001E0.cpp",
+      "text_start": "0x001001E0",
+      "text_end": "0x001001F8"
+    }
+  ]
+}

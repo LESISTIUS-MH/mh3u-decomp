@@ -1,0 +1,8 @@
+# MH3U EU (CTR-P-AMHP) — Verified Starter Symbol Table
+# Format: <name> = <section>:<vaddr>; // type:<function|object> size:0x<hex>
+# Verified against decompressed code.bin SHA-256 fb60817c7dbc0c246f14c4525bfc5ff7fc14698b99781e3d9f77fdeec0e83b6d
+
+fn_00100118 = .text:0x00100118; // type:function size:0x48
+fn_00100160 = .text:0x00100160; // type:function size:0x38
+fn_00100198 = .text:0x00100198; // type:function size:0x48
+fn_001001E0 = .text:0x001001E0; // type:function size:0x18

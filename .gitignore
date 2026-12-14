@@ -1,0 +1,21 @@
+# Strictly ignore copyrighted game binaries, ROMs, and proprietary compilers
+orig/
+build/
+tools/armcc/
+tools/objdiff-cli*
+*.bin
+*.cia
+*.3ds
+*.cci
+*.cxi
+*.app
+*.elf
+*.o
+*.axf
+*.map
+*.pyc
+__pycache__/
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db

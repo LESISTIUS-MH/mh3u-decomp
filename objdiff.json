@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/encounter/objdiff/main/config.schema.json",
+  "min_version": "2.0.0",
+  "build_target": false,
+  "build_base": false,
+  "progress_categories": [
+    {
+      "id": "game",
+      "name": "Game (MH3U)"
+    },
+    {
+      "id": "mt",
+      "name": "MT Framework"
+    },
+    {
+      "id": "sdk",
+      "name": "Nintendo CTR SDK"
+    }
+  ],
+  "units": [
+    {
+      "name": "init/fn_00100118",
+      "target_path": "build/mh3u_eu/target/init/fn_00100118.o",
+      "metadata": {
+        "progress_categories": [
+          "sdk"
+        ],
+        "source_path": "src/init/fn_00100118.cpp"
+      }
+    },
+    {
+      "name": "init/fn_00100160",
+      "target_path": "build/mh3u_eu/target/init/fn_00100160.o",
+      "metadata": {
+        "progress_categories": [
+          "sdk"
+        ],
+        "source_path": "src/init/fn_00100160.cpp"
+      }
+    },
+    {
+      "name": "init/fn_00100198",
+      "target_path": "build/mh3u_eu/target/init/fn_00100198.o",
+      "metadata": {
+        "progress_categories": [
+          "sdk"
+        ],
+        "source_path": "src/init/fn_00100198.cpp"
+      }
+    },
+    {
+      "name": "init/fn_001001E0",
+      "target_path": "build/mh3u_eu/target/init/fn_001001E0.o",
+      "metadata": {
+        "progress_categories": [
+          "sdk"
+        ],
+        "source_path": "src/init/fn_001001E0.cpp"
+      }
+    }
+  ]
+}
